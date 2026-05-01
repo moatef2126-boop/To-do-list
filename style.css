@@ -1,4 +1,156 @@
+/* Global variables */
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+}
 body{
-background: radial-gradient(circle, #44747c 0%, #2d728d 40%, #096f81 100%);
-height: 100vh;
+    background: rgb(239 241 242);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+/* Global variables */
+main{
+    margin: 100px auto;
+    border: 1px solid #aaa;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 0 20px 0 #0000001c;
+    background-color: #fafcfd;
+}
+main .header h1,
+main .header p{
+    margin: 5px;
+}
+main .header p{
+    font-size: 12px;
+    color: gray;
+}
+form{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7px;
+    margin: 10px 0;
+}
+form input{
+    padding: 10px 70px 10px 15px;
+    border-radius: 6px;
+    outline: none;
+    border: 1px solid #ccc;
+}
+select{
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+form button{
+    padding: 10px 20px;
+    border: 1px solid #118ad0;
+    border-radius: 6px;
+    background-color: #118ad0;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+form button:hover{
+    background-color: white;
+    color: black;
+}
+.select-type{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 220px;
+}
+.select-type .filter-btn{
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    padding: 10px 20px;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.select-type .filter-btn:hover{
+    background-color: #118ad0;
+    color: white;
+}
+.select-type .filter-btn.active{
+    background-color: #118ad0;
+    color: white;
+}
+.tasks-container .tasks{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    border-radius: 12px;
+    padding: 0 10px;
+}
+.tasks-container .tasks p{
+    width: 250px;
+}
+.tasks-container .tasks button{
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.tasks-container .tasks button:hover{
+    background-color: #f2f2f2;
+    border-radius: 5px;
+}
+.tasks-container .tasks .type{
+    padding: 5px;
+    background-color: #ffd8d8;
+    border-radius: 23px;
+    color: #cc2020;
+    font-size: 13px;
+}
+.tasks-container .tasks .check{
+    border: 1px solid #ccc;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.tasks-container .tasks .check:hover{
+    border: 1px solid #118ad0;
+
+}
+.footer{
+    border-top: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer p{
+    font-size: 13px;
+    color: gray;
+}
+.footer .clear,
+.footer .completed{
+    background-color: #fafcfd;
+    color: #7d7575;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.footer .clear:hover{
+    background-color: #e8eef1;
+}
+.footer .completed:hover{
+    background-color: #e8eef1;
 }

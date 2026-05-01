@@ -13,7 +13,7 @@
             <p>Wednesday, April 29</p>
         </div>
         <form action="">
-            <input type="text" name="new-task" id="task-input">
+            <input type="text" name="new-task" id="task-input" placeholder="Add a new task...">
             <select id="priority-select">
             <option value="med">Medium</option>
             <option value="high">High</option>
@@ -27,11 +27,16 @@
             <button class="filter-btn">Done</button>
         </div>
         <div class="tasks-container">
-
+            <div class="tasks">
+                <span class="check"></span>
+                <p>Take four videos from python</p>
+                <span class="type">high</span>
+                <button class="delete">✕</button>
+            </div>
         </div>
         <br>
         <div class="footer">
-            <p><span>2</span> tasks remain</p>
+            <p><span>2</span> tasks remaining</p>
             <button class="clear">Clear All</button>
             <button class="completed">Clear Completed</button>
         </div>
