@@ -12,6 +12,7 @@ body{
     align-items: center;
     justify-content: center;
     font-family: sans-serif;
+    margin: 0;
 }
 
 /* Global variables */
@@ -111,10 +112,20 @@ form button:hover{
 }
 .tasks-container .tasks .type{
     padding: 5px;
-    background-color: #ffd8d8;
     border-radius: 23px;
-    color: #cc2020;
     font-size: 13px;
+}
+.type.high{
+    background-color: #ffd8d8;
+    color: #cc2020;
+}
+.type.med{
+    background-color: #fcffd8;
+    color: #ccac20;
+}
+.type.low{
+    background-color: #d8f1ff;
+    color: #2093cc;
 }
 .tasks-container .tasks .check{
     border: 1px solid #ccc;

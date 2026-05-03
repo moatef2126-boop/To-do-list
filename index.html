@@ -15,31 +15,27 @@
         <form action="">
             <input type="text" name="new-task" id="task-input" placeholder="Add a new task...">
             <select id="priority-select">
-            <option value="med">Medium</option>
-            <option value="high">High</option>
-            <option value="low">Low</option>
+            <option id="opt-value" value="med">Medium</option>
+            <option id="opt-value" value="high">High</option>
+            <option id="opt-value" value="low">Low</option>
       </select>
       <button class="add" id="add">Add</button>
         </form>
-        <div class="select-type">
+        <div class="select-type" id="select-type">
             <button class="filter-btn active">All</button>
             <button class="filter-btn">Active</button>
             <button class="filter-btn">Done</button>
         </div>
-        <div class="tasks-container">
-            <div class="tasks">
-                <span class="check"></span>
-                <p>Take four videos from python</p>
-                <span class="type">high</span>
-                <button class="delete">✕</button>
-            </div>
+        <div class="tasks-container" id="tasks-container">
+
         </div>
         <br>
         <div class="footer">
-            <p><span>2</span> tasks remaining</p>
-            <button class="clear">Clear All</button>
-            <button class="completed">Clear Completed</button>
+            <p><span id="tasks-n">2</span> tasks remaining</p>
+            <button class="clear" id="clear">Clear All</button>
+            <button class="completed" id="completed">Clear Completed</button>
         </div>
     </main>
+    <script src="script.js"></script>
 </body>
 </html>
