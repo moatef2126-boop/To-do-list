@@ -74,3 +74,35 @@ function checked(i){
     localStorage.setItem('tasks' , JSON.stringify(taskData));
     showData();
 }
+const dateText = document.getElementById("date-text");
+
+function getDate() {
+    // هننادي API بيحدد الوقت بناءً على موقعك (أو القاهرة كمثال قريب)
+    fetch('https://worldtimeapi.org/api/timezone/Africa/Cairo')
+    .then(response => response.json()) // تحويل الرد لنظام JSON
+    .then(data => {
+        // الـ API بيرجع تاريخ كامل، هنقسمه عشان ناخد اللي محتاجينه
+        const fullDate = new Date(data.datetime); 
+        
+        // خيارات لتنسيق التاريخ بالعربي أو الإنجليزي
+        const options = { 
+            weekday: 'long', 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        };
+        
+        // عرض التاريخ في الصفحة
+        dateText.textContent = fullDate.toLocaleDateString('en-US', options);
+    })
+    .catch(error => {
+        console.log("Error fetching date:", error);
+        // لو الـ API مهنج، نستخدم وقت الجهاز كخطة بديلة (Fallback)
+        dateText.textContent = new Date().toLocaleDateString('en-US', { 
+            weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' 
+        });
+    });
+}
+
+// نادي الفانكشن عشان تشتغل أول ما الصفحة تفتح
+getDate();
