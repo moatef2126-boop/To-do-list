@@ -165,3 +165,31 @@ form button:hover{
 .footer .completed:hover{
     background-color: #e8eef1;
 }
+
+#notificationContainer{
+    position: fixed;
+    top: 20px;
+    right: 40px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    z-index: 999;
+}
+.alert{
+    background-color: #42a8df;
+    border-right: 5px solid whitesmoke;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 0 10px 0 var#ccc;
+    animation: slideIn 0.5s ease forwards, fadeOut 0.5s ease 2.5s forwards;
+}
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; pointer-events: none; }
+}
